@@ -1,0 +1,87 @@
+* {
+    box-sizing: border-box;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  body {
+    margin: 0;
+    background: linear-gradient(135deg, #dbeafe, #eff6ff);
+    height: 100vh;
+  }
+  
+  .container {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .hidden {
+    display: none;
+  }
+  
+  .card {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    width: 90%;
+    max-width: 400px;
+  }
+  
+  .emoji {
+    font-size: 50px;
+    margin-bottom: 10px;
+  }
+  
+  h1 {
+    margin: 10px 0;
+  }
+  
+  h2 {
+    margin-bottom: 25px;
+  }
+  
+  .buttons {
+    position: relative;
+    height: 60px;
+  }
+  
+  button {
+    padding: 12px 22px;
+    border-radius: 30px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  #yesBtn {
+    background: #ff4d88;
+    color: white;
+    margin-right: 10px;
+  }
+  
+  #noBtn {
+    background: #eee;
+    position: absolute;
+  }
+  
+  .hint {
+    margin-top: 30px;
+    font-size: 14px;
+    color: #777;
+  }
+  
+  .media img, .media video {
+    width: 100%;
+    border-radius: 15px;
+    margin-top: 20px;
+  }
+  
+  .love {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #ff4d88;
+  }
+  
